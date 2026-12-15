@@ -1,0 +1,7 @@
+=== SYSTEM PERFORMANCE REPORT ===
+Total Duration: 60.54 seconds
+Total Frames Processed: 455
+Average FPS: 7.52
+Total Vehicles Tracked: 24 (Approx)
+Total Violations Detected: 13
+=================================
